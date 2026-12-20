@@ -1,7 +1,9 @@
 # AI-Assisted Pre-RFP Analyzer & Workforce Scheduling Tracker
 
 **Business Operations | Financial Analysis | Workforce Planning | Microsoft Excel | AI**
-
+<img width="2065" height="1395" alt="Dashboard-image" src="https://github.com/user-attachments/assets/07d41a00-80b9-48c7-8314-322dfa1c1b5a" />
+<img width="2015" height="1188" alt="Staffing_Cost_Model" src="https://github.com/user-attachments/assets/7e631866-1006-4ac1-b911-3415c37108cc" />
+<img width="2340" height="1297" alt="Task_Hours_Breakdown" src="https://github.com/user-attachments/assets/03ed24b5-24bf-49fe-9bb1-cb8d260f6155" />
 ### Project Overview
 
 A fictional business operations case study simulating how a US facility management company evaluates a client RFP, estimates workforce requirements, calculates operational costs, and prepares for contract execution.
